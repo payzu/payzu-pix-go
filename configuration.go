@@ -89,7 +89,7 @@ type Configuration struct {
 func NewConfiguration() *Configuration {
 	cfg := &Configuration{
 		DefaultHeader:    make(map[string]string),
-		UserAgent:        "OpenAPI-Generator/4.2.0/go",
+		UserAgent:        "OpenAPI-Generator/4.3.0/go",
 		Debug:            false,
 		Servers:          ServerConfigurations{
 			{
@@ -97,7 +97,7 @@ func NewConfiguration() *Configuration {
 				Description: "Produção",
 			},
 			{
-				URL: "https://pix.sandbox.payzu.dev/v1",
+				URL: "https://api.pix.sandbox.payzu.dev/v1",
 				Description: "Sandbox",
 			},
 		},
