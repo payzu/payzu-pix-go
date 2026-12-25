@@ -1,5 +1,12 @@
 # Changelog
 
+## 4.4.2
+
+### Correção
+
+- Os filtros por valor nas consultas (`Amount`, `AmountMin`, `AmountMax`, `AmountFrom` e `AmountTo`) perdiam centavos a partir de R$ 131.072,00. Filtrar por `150000.01` buscava `150000.02`. O valor enviado e o valor lido já estavam certos na 4.4.1.
+- Atualize com `go get github.com/payzu/payzu-pix-go/v4@v4.4.2`.
+
 ## 4.4.1
 
 ### Correção
