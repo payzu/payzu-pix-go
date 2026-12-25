@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.4.3
+
+### Correção
+
+- Atualize com `go get github.com/payzu/payzu-pix-go/v4@v4.4.3`.
+
 ## 4.4.2
 
 ### Correção
